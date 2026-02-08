@@ -1,0 +1,25 @@
+{
+  "id": "ibm_marrakesh_2026_02_07",
+  "backend": "ibm_marrakesh",
+  "source": "ibm_qpu",
+  "job_ids": [
+    "d63sjrjc4tus73ff0vng"
+  ],
+  "total_trials": 200000,
+  "shots_per_bucket": 50000,
+  "seed": 980271135,
+  "created_at": 1770506797.1204538,
+  "sha256": "b32ea6f703fd09c1a9e9b2b7a07434c79876311ce97bd39fd6e1a893f730d893",
+  "chunks": 40,
+  "trials_per_chunk": 5000,
+  "qubits": [
+    5,
+    6
+  ],
+  "edge_score": 1.0111330700557961,
+  "cx_error": 0.0014425122350145425,
+  "swap_count": 0,
+  "circuit_depth": 8,
+  "mitigation_used": true,
+  "resilience_level": 1
+}

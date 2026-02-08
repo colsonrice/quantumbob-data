@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "seasons": [
+    {
+      "id": "ibm_marrakesh_2026_02_07",
+      "backend": "ibm_marrakesh",
+      "source": "ibm_qpu",
+      "total_trials": 200000,
+      "shots_per_bucket": 50000,
+      "chunks": 40,
+      "trials_per_chunk": 5000,
+      "created_at": 1770506797.1204538,
+      "sha256": "b32ea6f703fd09c1a9e9b2b7a07434c79876311ce97bd39fd6e1a893f730d893",
+      "grade": "Excellent",
+      "alice_accuracy": 0.83,
+      "chsh_s": 2.64,
+      "seed": 980271135,
+      "qpu_info": {
+        "qubits": [
+          5,
+          6
+        ],
+        "cx_error": 0.0014425122350145425,
+        "circuit_depth": 8
+      }
+    }
+  ]
+}
